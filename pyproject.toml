@@ -1,0 +1,17 @@
+[project]
+name = "engage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.1.1",
+    "flax>=0.10.4",
+    "huggingface-hub>=0.35.3",
+    "jax==0.4.38",
+    "optax>=0.2.5",
+    "orbax>=0.1.9",
+    "qwix>=0.1.0",
+    "safetensors>=0.6.2",
+    "transformers>=4.56.2",
+]
